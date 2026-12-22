@@ -110,7 +110,7 @@
         {
           "time": "22:00–00:00",
           "name": "WANTED",
-          "status": "open",
+          "status": "closed",
           "discord": "https://discord.gg/Kae5tgZN4n",
           "note": ""
         },
@@ -196,7 +196,7 @@
         {
           "time": "21:00–23:00",
           "name": "H&H",
-          "status": "closed",
+          "status": "open",
           "discord": "https://discord.gg/UDxcpMxz5p",
           "note": ""
         },
